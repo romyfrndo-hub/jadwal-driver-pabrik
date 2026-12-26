@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jadwal Driver Pabrik</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #172033;
+}
+
+header {
+  background: #12345a;
+  color: white;
+  padding: 22px 18px;
+}
+
+header h2 {
+  font-size: 21px;
+  margin-bottom: 6px;
+}
+
+header p {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.container {
+  padding: 18px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.section-title {
+  margin: 8px 0 15px;
+  font-size: 18px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #00000008;
+}
+
+.card p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.card h2 {
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.blue { color: #2563eb; }
+.green { color: #16a34a; }
+.orange { color: #ea580c; }
+.red { color: #dc2626; }
+
+.panel {
+  background: white;
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.panel h3 {
+  margin-bottom: 15px;
+}
+
+.driver {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #e2e8f0;
+  gap: 10px;
+}
+
+.driver:last-child {
+  border: none;
+}
+
+.driver small {
+  color: #64748b;
+}
+
+.status {
+  font-size: 11px;
+  padding: 6px 9px;
+  border-radius: 20px;
+  background: #dcfce7;
+  color: #166534;
+  white-space: nowrap;
+}
+
+.busy {
+  background: #ffedd5;
+  color: #9a3412;
+}
+
+.rest {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Jadwal Driver Pabrik</h2>
+  <p>Dashboard Manajemen Operasional</p>
+</header>
+
+<main class="container">
+
+  <h3 class="section-title">Ringkasan Operasional</h3>
+
+  <div class="cards">
+
+    <div class="card">
+      <p>Total Driver</p>
+      <h2 class="blue">12</h2>
+    </div>
+
+    <div class="card">
+      <p>Driver Tersedia</p>
+      <h2 class="green">6</h2>
+    </div>
+
+    <div class="card">
+      <p>Sedang Bertugas</p>
+      <h2 class="orange">4</h2>
+    </div>
+
+    <div class="card">
+      <p>Sedang Istirahat</p>
+      <h2 class="red">2</h2>
+    </div>
+
+  </div>
+
+  <section class="panel">
+    <h3>Status Driver</h3>
+
+    <div class="driver">
+      <div>
+        <strong>Driver 01</strong><br>
+        <small>Kendaraan: BA 1234 XX</small>
+      </div>
+      <span class="status">Tersedia</span>
+    </div>
+
+    <div class="driver">
+      <div>
+        <strong>Driver 02</strong><br>
+        <small>Kendaraan: BA 2345 XX</small>
+      </div>
+      <span class="status busy">Bertugas</span>
+    </div>
+
+    <div class="driver">
+      <div>
+        <strong>Driver 03</strong><br>
+        <small>Kendaraan: BA 3456 XX</small>
+      </div>
+      <span class="status rest">Istirahat</span>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  Aplikasi Jadwal Driver Pabrik
+</footer>
+
+<script>
+document.title = "Jadwal Driver Pabrik";
+console.log("Aplikasi berhasil dimuat!");
+</script>
+
+</body>
+</html>
